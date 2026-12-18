@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="510" viewBox="0 0 840 510" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Каскод із парою Дарлінгтона · модель для AC</title>
+<rect x="1" y="1" width="838" height="508" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Каскод із парою Дарлінгтона · модель для AC</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<polyline points="446.00,270.00 494.00,270.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="494.00,241.00 494.00,299.00" fill="none" stroke="#225caf" stroke-width="5"/>
+<polyline points="526.00,214.00 526.00,237.00 494.00,259.00" fill="none" stroke="#225caf" stroke-width="2.8"/>
+<polyline points="526.00,326.00 526.00,303.00 494.00,281.00" fill="none" stroke="#225caf" stroke-width="2.8"/>
+<polyline points="502.00,286.00 523.00,301.00" fill="none" stroke="#225caf" stroke-width="3"/>
+<polyline points="517.24,290.47 523.00,301.00 511.17,298.97" fill="none" stroke="#225caf" stroke-width="3"/>
+<text x="543" y="276.1" text-anchor="start" font-size="18" font-weight="650" fill="#225caf">VT3</text>
+<polyline points="270.00,214.00 318.00,214.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="318.00,185.00 318.00,243.00" fill="none" stroke="#225caf" stroke-width="5"/>
+<polyline points="350.00,158.00 350.00,181.00 318.00,203.00" fill="none" stroke="#225caf" stroke-width="2.8"/>
+<polyline points="350.00,270.00 350.00,247.00 318.00,225.00" fill="none" stroke="#225caf" stroke-width="2.8"/>
+<polyline points="326.00,230.00 347.00,245.00" fill="none" stroke="#225caf" stroke-width="3"/>
+<polyline points="341.24,234.47 347.00,245.00 335.17,242.97" fill="none" stroke="#225caf" stroke-width="3"/>
+<text x="367" y="220.1" text-anchor="start" font-size="18" font-weight="650" fill="#225caf">VT2</text>
+<polyline points="350.00,270.00 446.00,270.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="350.00,158.00 350.00,126.00 526.00,126.00 526.00,214.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="526" cy="126" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<polyline points="270.00,214.00 192.00,214.00 192.00,235.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="192.00,235.00 192.00,241.00" fill="none" stroke="#536a7c" stroke-width="2.8"/>
+<polyline points="178.00,241.00 206.00,241.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="183.00,247.00 201.00,247.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="188.00,253.00 196.00,253.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<text x="187" y="187.8" text-anchor="middle" font-size="17" font-weight="450" fill="#007972">База VT2</text>
+<polyline points="526.00,126.00 698.00,126.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="635" cy="126" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<polyline points="635.00,126.00 635.00,316.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<rect x="625" y="197.0" width="20" height="48" rx="1" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="658" y="227.1" text-anchor="start" font-size="18" font-weight="450" fill="#225caf">5 кОм</text>
+<polyline points="635.00,316.00 635.00,322.00" fill="none" stroke="#536a7c" stroke-width="2.8"/>
+<polyline points="621.00,322.00 649.00,322.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="626.00,328.00 644.00,328.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="631.00,334.00 639.00,334.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<circle cx="698" cy="126" r="5" stroke="#007972" stroke-width="2" fill="#ffffff"/>
+<text x="710" y="132.5" text-anchor="start" font-size="19" font-weight="650" fill="#007972">Uвих</text>
+<polyline points="446.00,382.00 494.00,382.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="494.00,353.00 494.00,411.00" fill="none" stroke="#225caf" stroke-width="5"/>
+<polyline points="526.00,326.00 526.00,361.00 494.00,361.00" fill="none" stroke="#225caf" stroke-width="2.8"/>
+<polyline points="526.00,438.00 526.00,403.00 494.00,403.00" fill="none" stroke="#225caf" stroke-width="2.8"/>
+<polyline points="467.00,382.00 490.00,382.00" fill="none" stroke="#225caf" stroke-width="3"/>
+<polyline points="479.19,376.78 490.00,382.00 479.19,387.22" fill="none" stroke="#225caf" stroke-width="3"/>
+<text x="543" y="388.1" text-anchor="start" font-size="18" font-weight="650" fill="#225caf">VT1</text>
+<polyline points="526.00,438.00 526.00,444.00" fill="none" stroke="#536a7c" stroke-width="2.8"/>
+<polyline points="512.00,444.00 540.00,444.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="517.00,450.00 535.00,450.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="522.00,456.00 530.00,456.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="446.00,382.00 153.00,382.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="153" cy="382" r="5" stroke="#007972" stroke-width="2" fill="#ffffff"/>
+<text x="141" y="388.5" text-anchor="end" font-size="19" font-weight="650" fill="#007972">Uвх</text>
+<circle cx="303" cy="382" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<polyline points="303.00,382.00 303.00,458.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<rect x="293" y="396.0" width="20" height="48" rx="1" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="326" y="426.1" text-anchor="start" font-size="18" font-weight="450" fill="#225caf">1 МОм</text>
+<polyline points="303.00,458.00 303.00,464.00" fill="none" stroke="#536a7c" stroke-width="2.8"/>
+<polyline points="289.00,464.00 317.00,464.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="294.00,470.00 312.00,470.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+<polyline points="299.00,476.00 307.00,476.00" fill="none" stroke="#536a7c" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="362" viewBox="0 0 840 362" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Польові транзистори · способи керування</title>
+<rect x="1" y="1" width="838" height="360" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Польові транзистори · способи керування</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<rect x="29.0" y="79" width="382.0" height="120" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="220.0" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">JFET</text>
+<text x="220.0" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Керувальний p–n перехід</text>
+<text x="220.0" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">n- або p-канал</text>
+<rect x="429.0" y="79" width="382.0" height="120" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="620.0" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#007972">MOSFET</text>
+<text x="620.0" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Ізольований затвор</text>
+<text x="620.0" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">n- або p-канал</text>
+<rect x="29.0" y="215" width="382.0" height="120" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="220.0" y="268.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Вбудований канал MOSFET</text>
+<text x="220.0" y="293.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Провідний при Ugs = 0</text>
+<rect x="429.0" y="215" width="382.0" height="120" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="620.0" y="268.1" text-anchor="middle" font-size="18" font-weight="650" fill="#007972">Індукований канал MOSFET</text>
+<text x="620.0" y="293.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Виникає за порогової напруги</text>
+</svg>

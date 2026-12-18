@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="235" viewBox="0 0 840 235" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Вторинне джерело живлення</title>
+<rect x="1" y="1" width="838" height="233" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Вторинне джерело живлення</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<rect x="39.0" y="101" width="121.6" height="87" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="99.8" y="136.6" text-anchor="middle" font-size="15" font-weight="650" fill="#007972">Вторинна</text>
+<text x="99.8" y="162.3" text-anchor="middle" font-size="14" font-weight="450" fill="#18344c">обмотка</text>
+<rect x="196.6" y="101" width="121.6" height="87" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="257.4" y="136.6" text-anchor="middle" font-size="15" font-weight="650" fill="#225caf">Діодний</text>
+<text x="257.4" y="162.3" text-anchor="middle" font-size="14" font-weight="450" fill="#18344c">міст</text>
+<polyline points="161.60,145.00 193.60,145.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="182.79,139.78 193.60,145.00 182.79,150.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="354.2" y="101" width="121.6" height="87" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="415.0" y="136.6" text-anchor="middle" font-size="15" font-weight="650" fill="#225caf">Фільтр</text>
+<text x="415.0" y="162.3" text-anchor="middle" font-size="14" font-weight="450" fill="#18344c">C</text>
+<polyline points="319.20,145.00 351.20,145.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="340.39,139.78 351.20,145.00 340.39,150.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="511.79999999999995" y="101" width="121.6" height="87" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="572.5999999999999" y="149.6" text-anchor="middle" font-size="15" font-weight="650" fill="#225caf">Регулятор</text>
+<polyline points="476.80,145.00 508.80,145.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="497.99,139.78 508.80,145.00 497.99,150.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="669.4" y="101" width="121.6" height="87" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="730.1999999999999" y="136.6" text-anchor="middle" font-size="15" font-weight="650" fill="#225caf">Вихід</text>
+<text x="730.1999999999999" y="162.3" text-anchor="middle" font-size="14" font-weight="450" fill="#18344c">до Rн</text>
+<polyline points="634.40,145.00 666.40,145.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="655.59,139.78 666.40,145.00 655.59,150.22" fill="none" stroke="#007972" stroke-width="3"/>
+</svg>

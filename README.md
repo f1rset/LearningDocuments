@@ -77,7 +77,7 @@
 
 ---
 
-### 🔌 [Аналогова схемотехніка (Analog Circuit Design)](analog-circuit-design/prerequisites/index.md)
+### 🔌 [Аналогова схемотехніка (Analog Circuit Design)](analog-circuit-design/lectures/index.md)
 
 #### 📘 Базові фізичні основи (Prerequisites)
 * [01. Електростатика та потенціал](analog-circuit-design/prerequisites/01-electrostatics-and-potential.md)
@@ -128,9 +128,23 @@
   * 🛠️ [Задачі для напрацювання (10 розрахункових завдань)](analog-circuit-design/lectures/l7/tasks.md)
   * ❓ [Q&A / Запитання та відповіді](analog-circuit-design/lectures/l7/questions.md)
 
+#### Обробка сигналів, генератори, потужність і живлення
+
+* [Лекція 8. Інтегратори, диференціатори та фазообертачі](analog-circuit-design/lectures/l8/index.md)
+* [Лекція 9. Активні фільтри першого та другого порядків](analog-circuit-design/lectures/l9/index.md)
+* [Лекція 10. Смугові, режекторні фільтри та ФВЧ другого порядку](analog-circuit-design/lectures/l10/index.md)
+* [Лекція 11. Нелінійні функціональні перетворювачі](analog-circuit-design/lectures/l11/index.md)
+* [Лекція 12. RC-генератори гармонічних коливань](analog-circuit-design/lectures/l12/index.md)
+* [Лекція 13. LC-генератори та стабілізація частоти](analog-circuit-design/lectures/l13/index.md)
+* [Лекція 14. Підсилювачі потужності](analog-circuit-design/lectures/l14/index.md)
+* [Лекція 15. Випрямлячі, фільтри та стабілізатори живлення](analog-circuit-design/lectures/l15/index.md)
+
 #### 🔬 Лабораторні та практичні роботи
-* 🧪 **Командна робота 1:** [Підсилювачі на біполярних транзисторах (BJT BC547C: СЕ, СК, СБ)](analog-circuit-design/laboratoryWorks/team_work1/index.md)
-* 🧪 **Практичне завдання 1:** [Розрахунок та моделювання схеми зміщення BJT (2SA1015)](analog-circuit-design/laboratoryWorks/self_work1/index.md)
+* [Прилади, методика вимірювань і повнота звітів](analog-circuit-design/laboratoryWorks/index.md)
+* [ЛР 1. Методичка](analog-circuit-design/laboratoryWorks/Лабораторна%20робота_1.docx.pdf)
+* [ЛР 2. Зворотний зв’язок у підсилювачах](analog-circuit-design/laboratoryWorks/work2/index.md) · [PDF](analog-circuit-design/laboratoryWorks/work2/LR2.pdf) · [DOCX](analog-circuit-design/laboratoryWorks/work2/LR2.docx)
+* [ЛР 3. Операційні ланки нульового порядку](analog-circuit-design/laboratoryWorks/work3/index.md) · [PDF](analog-circuit-design/laboratoryWorks/work3/LR3.pdf) · [DOCX](analog-circuit-design/laboratoryWorks/work3/LR3.docx)
+* [ЛР 4. Активні RC-фільтри](analog-circuit-design/laboratoryWorks/work4/index.md) · [PDF](analog-circuit-design/laboratoryWorks/work4/LR4.pdf) · [DOCX](analog-circuit-design/laboratoryWorks/work4/LR4.docx)
 
 ---
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="367" viewBox="0 0 840 367" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Еквівалентна схема підсилювача напруги</title>
+<rect x="1" y="1" width="838" height="365" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Еквівалентна схема підсилювача напруги</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<polyline points="130.00,298.00 715.00,298.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="130.00,135.00 256.00,135.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="256.00,135.00 256.00,298.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<rect x="246" y="192.5" width="20" height="48" rx="1" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="279" y="222.6" text-anchor="start" font-size="18" font-weight="450" fill="#225caf">Rвх</text>
+<circle cx="256" cy="298" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<polyline points="467.00,135.00 467.00,298.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="467" cy="217" r="34" stroke="#225caf" stroke-width="2" fill="#ffffff"/>
+<text x="467" y="208.8" text-anchor="middle" font-size="20" font-weight="450" fill="#225caf">+</text>
+<text x="467" y="237.8" text-anchor="middle" font-size="20" font-weight="450" fill="#225caf">−</text>
+<text x="525" y="223.1" text-anchor="start" font-size="18" font-weight="450" fill="#225caf">Kхх · Uвх</text>
+<circle cx="467" cy="298" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<polyline points="467.00,135.00 715.00,135.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<rect x="565.0" y="125" width="52" height="20" rx="1" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="591.0" y="114.1" text-anchor="middle" font-size="18" font-weight="450" fill="#225caf">Rвих</text>
+<circle cx="130" cy="135" r="5" stroke="#007972" stroke-width="2" fill="#ffffff"/>
+<text x="118" y="141.5" text-anchor="end" font-size="19" font-weight="650" fill="#007972">Uвх</text>
+<circle cx="715" cy="135" r="5" stroke="#007972" stroke-width="2" fill="#ffffff"/>
+<text x="727" y="141.5" text-anchor="start" font-size="19" font-weight="650" fill="#007972">Uвих</text>
+<circle cx="130" cy="298" r="5" stroke="#007972" stroke-width="2" fill="#ffffff"/>
+<text x="118" y="304.5" text-anchor="end" font-size="19" font-weight="650" fill="#007972">0</text>
+<circle cx="715" cy="298" r="5" stroke="#007972" stroke-width="2" fill="#ffffff"/>
+<text x="727" y="304.5" text-anchor="start" font-size="19" font-weight="650" fill="#007972">0</text>
+</svg>

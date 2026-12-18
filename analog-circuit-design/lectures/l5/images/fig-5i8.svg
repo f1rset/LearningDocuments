@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="408" viewBox="0 0 840 408" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Полюси передаточної функції на s-площині</title>
+<rect x="1" y="1" width="838" height="406" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Полюси передаточної функції на s-площині</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<rect x="58" y="88" width="358" height="282" rx="0" fill="#e1f5ef" stroke="#ffffff" stroke-width="2"/>
+<rect x="418" y="88" width="358" height="282" rx="0" fill="#fff0e7" stroke="#ffffff" stroke-width="2"/>
+<polyline points="59.00,235.00 788.00,235.00" fill="none" stroke="#18344c" stroke-width="3"/>
+<polyline points="777.19,229.78 788.00,235.00 777.19,240.22" fill="none" stroke="#18344c" stroke-width="3"/>
+<polyline points="417.00,370.00 417.00,79.00" fill="none" stroke="#18344c" stroke-width="3"/>
+<polyline points="411.78,89.81 417.00,79.00 422.22,89.81" fill="none" stroke="#18344c" stroke-width="3"/>
+<text x="451" y="101.8" text-anchor="middle" font-size="20" font-weight="450" fill="#18344c">jω</text>
+<text x="786" y="264.8" text-anchor="middle" font-size="20" font-weight="450" fill="#18344c">σ</text>
+<polyline points="220.00,166.00 234.00,180.00" fill="none" stroke="#007972" stroke-width="4"/>
+<polyline points="220.00,180.00 234.00,166.00" fill="none" stroke="#007972" stroke-width="4"/>
+<polyline points="220.00,290.00 234.00,304.00" fill="none" stroke="#007972" stroke-width="4"/>
+<polyline points="220.00,304.00 234.00,290.00" fill="none" stroke="#007972" stroke-width="4"/>
+<polyline points="583.00,228.00 597.00,242.00" fill="none" stroke="#bb4d19" stroke-width="4"/>
+<polyline points="583.00,242.00 597.00,228.00" fill="none" stroke="#bb4d19" stroke-width="4"/>
+<polyline points="321.00,228.00 335.00,242.00" fill="none" stroke="#007972" stroke-width="4"/>
+<polyline points="321.00,242.00 335.00,228.00" fill="none" stroke="#007972" stroke-width="4"/>
+<text x="223" y="124.8" text-anchor="middle" font-size="20" font-weight="450" fill="#007972">Re s &lt; 0</text>
+<text x="223" y="348.8" text-anchor="middle" font-size="20" font-weight="450" fill="#007972">Згасання</text>
+<text x="600" y="124.8" text-anchor="middle" font-size="20" font-weight="450" fill="#bb4d19">Re s &gt; 0</text>
+<text x="600" y="348.8" text-anchor="middle" font-size="20" font-weight="450" fill="#bb4d19">Наростання</text>
+</svg>

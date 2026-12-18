@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="493" viewBox="0 0 900 493" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Чотири способи замикання петлі НЗЗ</title>
+<rect x="1" y="1" width="898" height="491" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Чотири способи замикання петлі НЗЗ</text>
+<polyline points="22.00,60.00 878.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<text x="228" y="101.5" text-anchor="middle" font-size="19" font-weight="650" fill="#18344c">Послідовний за напругою</text>
+<text x="58" y="169.8" text-anchor="middle" font-size="17" font-weight="450" fill="#007972">uвх</text>
+<polyline points="80.00,164.00 116.00,164.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="105.19,158.78 116.00,164.00 105.19,169.22" fill="none" stroke="#007972" stroke-width="3"/>
+<circle cx="135" cy="164" r="17" stroke="#225caf" stroke-width="2" fill="#ffffff"/>
+<text x="135" y="169.4" text-anchor="middle" font-size="16" font-weight="450" fill="#225caf">Σ</text>
+<polyline points="152.00,164.00 191.00,164.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="180.19,158.78 191.00,164.00 180.19,169.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="191" y="137" width="109" height="54" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="245.5" y="170.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Ku</text>
+<polyline points="300.00,164.00 376.00,164.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="365.19,158.78 376.00,164.00 365.19,169.22" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="406" y="169.8" text-anchor="middle" font-size="17" font-weight="450" fill="#bb4d19">uвих</text>
+<polyline points="339.00,164.00 339.00,232.00 292.00,232.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="339" cy="164" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<rect x="196" y="208" width="96" height="48" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="244.0" y="238.5" text-anchor="middle" font-size="19" font-weight="650" fill="#007972">χ</text>
+<polyline points="196.00,232.00 135.00,232.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="135.00,232.00 135.00,183.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="129.78,193.81 135.00,183.00 140.22,193.81" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="113" y="207.5" text-anchor="middle" font-size="19" font-weight="450" fill="#bb4d19">−</text>
+<text x="670" y="101.5" text-anchor="middle" font-size="19" font-weight="650" fill="#18344c">Послідовний за струмом</text>
+<text x="500" y="169.8" text-anchor="middle" font-size="17" font-weight="450" fill="#007972">uвх</text>
+<polyline points="522.00,164.00 558.00,164.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="547.19,158.78 558.00,164.00 547.19,169.22" fill="none" stroke="#007972" stroke-width="3"/>
+<circle cx="577" cy="164" r="17" stroke="#225caf" stroke-width="2" fill="#ffffff"/>
+<text x="577" y="169.4" text-anchor="middle" font-size="16" font-weight="450" fill="#225caf">Σ</text>
+<polyline points="594.00,164.00 633.00,164.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="622.19,158.78 633.00,164.00 622.19,169.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="633" y="137" width="109" height="54" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="687.5" y="170.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Y₂₁</text>
+<polyline points="742.00,164.00 818.00,164.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="807.19,158.78 818.00,164.00 807.19,169.22" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="848" y="169.8" text-anchor="middle" font-size="17" font-weight="450" fill="#bb4d19">iвих</text>
+<polyline points="781.00,164.00 781.00,232.00 734.00,232.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="781" cy="164" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<rect x="638" y="208" width="96" height="48" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="686.0" y="238.5" text-anchor="middle" font-size="19" font-weight="650" fill="#007972">χ</text>
+<polyline points="638.00,232.00 577.00,232.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="577.00,232.00 577.00,183.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="571.78,193.81 577.00,183.00 582.22,193.81" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="555" y="207.5" text-anchor="middle" font-size="19" font-weight="450" fill="#bb4d19">−</text>
+<text x="228" y="311.5" text-anchor="middle" font-size="19" font-weight="650" fill="#18344c">Паралельний за напругою</text>
+<text x="58" y="379.8" text-anchor="middle" font-size="17" font-weight="450" fill="#007972">iвх</text>
+<polyline points="80.00,374.00 116.00,374.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="105.19,368.78 116.00,374.00 105.19,379.22" fill="none" stroke="#007972" stroke-width="3"/>
+<circle cx="135" cy="374" r="17" stroke="#225caf" stroke-width="2" fill="#ffffff"/>
+<text x="135" y="379.4" text-anchor="middle" font-size="16" font-weight="450" fill="#225caf">Σ</text>
+<polyline points="152.00,374.00 191.00,374.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="180.19,368.78 191.00,374.00 180.19,379.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="191" y="347" width="109" height="54" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="245.5" y="380.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Z₂₁</text>
+<polyline points="300.00,374.00 376.00,374.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="365.19,368.78 376.00,374.00 365.19,379.22" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="406" y="379.8" text-anchor="middle" font-size="17" font-weight="450" fill="#bb4d19">uвих</text>
+<polyline points="339.00,374.00 339.00,442.00 292.00,442.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="339" cy="374" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<rect x="196" y="418" width="96" height="48" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="244.0" y="448.5" text-anchor="middle" font-size="19" font-weight="650" fill="#007972">χ</text>
+<polyline points="196.00,442.00 135.00,442.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="135.00,442.00 135.00,393.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="129.78,403.81 135.00,393.00 140.22,403.81" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="113" y="417.5" text-anchor="middle" font-size="19" font-weight="450" fill="#bb4d19">−</text>
+<text x="670" y="311.5" text-anchor="middle" font-size="19" font-weight="650" fill="#18344c">Паралельний за струмом</text>
+<text x="500" y="379.8" text-anchor="middle" font-size="17" font-weight="450" fill="#007972">iвх</text>
+<polyline points="522.00,374.00 558.00,374.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="547.19,368.78 558.00,374.00 547.19,379.22" fill="none" stroke="#007972" stroke-width="3"/>
+<circle cx="577" cy="374" r="17" stroke="#225caf" stroke-width="2" fill="#ffffff"/>
+<text x="577" y="379.4" text-anchor="middle" font-size="16" font-weight="450" fill="#225caf">Σ</text>
+<polyline points="594.00,374.00 633.00,374.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="622.19,368.78 633.00,374.00 622.19,379.22" fill="none" stroke="#007972" stroke-width="3"/>
+<rect x="633" y="347" width="109" height="54" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="687.5" y="380.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Ki</text>
+<polyline points="742.00,374.00 818.00,374.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="807.19,368.78 818.00,374.00 807.19,379.22" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="848" y="379.8" text-anchor="middle" font-size="17" font-weight="450" fill="#bb4d19">iвих</text>
+<polyline points="781.00,374.00 781.00,442.00 734.00,442.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<circle cx="781" cy="374" r="5" stroke="#18344c" stroke-width="2" fill="#18344c"/>
+<rect x="638" y="418" width="96" height="48" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="686.0" y="448.5" text-anchor="middle" font-size="19" font-weight="650" fill="#007972">χ</text>
+<polyline points="638.00,442.00 577.00,442.00" fill="none" stroke="#18344c" stroke-width="2.8"/>
+<polyline points="577.00,442.00 577.00,393.00" fill="none" stroke="#007972" stroke-width="3"/>
+<polyline points="571.78,403.81 577.00,393.00 582.22,403.81" fill="none" stroke="#007972" stroke-width="3"/>
+<text x="555" y="417.5" text-anchor="middle" font-size="19" font-weight="450" fill="#bb4d19">−</text>
+</svg>

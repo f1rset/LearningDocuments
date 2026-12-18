@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Початкові оцінки для схеми з подільником</title>
+<rect x="1" y="1" width="838" height="224" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Початкові оцінки для схеми з подільником</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<rect x="29.0" y="79" width="248.66666666666669" height="120" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="153.33333333333334" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Подільник бази</text>
+<text x="153.33333333333334" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Iділ ≈ (5…10) Ib</text>
+<text x="153.33333333333334" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Rb ≤ 0,1 β Re</text>
+<rect x="295.6666666666667" y="79" width="248.66666666666669" height="120" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="420.0" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#007972">Емітер</text>
+<text x="420.0" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Ue ≈ (0,1…0,2) Vcc</text>
+<text x="420.0" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Типово 1…1,5 В</text>
+<rect x="562.3333333333334" y="79" width="248.66666666666669" height="120" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="686.6666666666667" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Робоча точка</text>
+<text x="686.6666666666667" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Uce ≈ 0,5 Vcc</text>
+<text x="686.6666666666667" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Перевір обидві межі</text>
+</svg>

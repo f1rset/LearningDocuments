@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" font-family="DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img"><title>Два незалежні способи класифікації ЗЗ</title>
+<rect x="1" y="1" width="838" height="224" rx="14" fill="#ffffff" stroke="#ccdae6" stroke-width="2"/>
+<rect x="20" y="18" width="6" height="26" rx="2" fill="#007972" stroke="#007972" stroke-width="2"/>
+<text x="42" y="38.8" text-anchor="start" font-size="23" font-weight="650" fill="#18344c">Два незалежні способи класифікації ЗЗ</text>
+<polyline points="22.00,60.00 818.00,60.00" fill="none" stroke="#ccdae6" stroke-width="1.5"/>
+<rect x="29.0" y="79" width="382.0" height="120" rx="10" fill="#f1f7fc" stroke="#225caf" stroke-width="2"/>
+<text x="220.0" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#225caf">Введення на вході</text>
+<text x="220.0" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Послідовне · сума напруг</text>
+<text x="220.0" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Паралельне · сума струмів</text>
+<rect x="429.0" y="79" width="382.0" height="120" rx="10" fill="#f1f7fc" stroke="#007972" stroke-width="2"/>
+<text x="620.0" y="119.1" text-anchor="middle" font-size="18" font-weight="650" fill="#007972">Зняття на виході</text>
+<text x="620.0" y="144.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Напруга · паралельно навантаженню</text>
+<text x="620.0" y="170.8" text-anchor="middle" font-size="17" font-weight="450" fill="#18344c">Струм · послідовно з ним</text>
+</svg>

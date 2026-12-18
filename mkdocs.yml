@@ -125,6 +125,7 @@ nav:
       - 11. Файлові системи та I/O: computer-systems-and-os/notes/11-storage-file-systems-and-io.md
       - 12. Віртуалізація, контейнери, безпека: computer-systems-and-os/notes/12-virtualization-containers-and-security.md
   - Аналогова схемотехніка:
+      - Карта курсу: analog-circuit-design/lectures/index.md
       - Вступ та зміст: analog-circuit-design/prerequisites/index.md
       - Шпаргалка (Cheat Sheet): analog-circuit-design/prerequisites/cheat-sheet.md
       - 01. Електростатика: analog-circuit-design/prerequisites/01-electrostatics-and-potential.md
@@ -178,11 +179,59 @@ nav:
           - Приклад розрахунку (Example): analog-circuit-design/lectures/l7/example.md
           - Задачі для напрацювання (Tasks): analog-circuit-design/lectures/l7/tasks.md
           - Питання та відповіді (Q&A): analog-circuit-design/lectures/l7/questions.md
+      - Лекція 8 (Інтегратори, диференціатори та фазообертачі):
+          - Конспект: analog-circuit-design/lectures/l8/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l8/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l8/example.md
+          - Задачі: analog-circuit-design/lectures/l8/tasks.md
+          - Запитання: analog-circuit-design/lectures/l8/questions.md
+      - Лекція 9 (Активні фільтри першого та другого порядків):
+          - Конспект: analog-circuit-design/lectures/l9/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l9/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l9/example.md
+          - Задачі: analog-circuit-design/lectures/l9/tasks.md
+          - Запитання: analog-circuit-design/lectures/l9/questions.md
+      - Лекція 10 (Смугові, режекторні фільтри та ФВЧ другого порядку):
+          - Конспект: analog-circuit-design/lectures/l10/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l10/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l10/example.md
+          - Задачі: analog-circuit-design/lectures/l10/tasks.md
+          - Запитання: analog-circuit-design/lectures/l10/questions.md
+      - Лекція 11 (Нелінійні функціональні перетворювачі):
+          - Конспект: analog-circuit-design/lectures/l11/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l11/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l11/example.md
+          - Задачі: analog-circuit-design/lectures/l11/tasks.md
+          - Запитання: analog-circuit-design/lectures/l11/questions.md
+      - Лекція 12 (RC-генератори гармонічних коливань):
+          - Конспект: analog-circuit-design/lectures/l12/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l12/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l12/example.md
+          - Задачі: analog-circuit-design/lectures/l12/tasks.md
+          - Запитання: analog-circuit-design/lectures/l12/questions.md
+      - Лекція 13 (LC-генератори та стабілізація частоти):
+          - Конспект: analog-circuit-design/lectures/l13/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l13/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l13/example.md
+          - Задачі: analog-circuit-design/lectures/l13/tasks.md
+          - Запитання: analog-circuit-design/lectures/l13/questions.md
+      - Лекція 14 (Підсилювачі потужності):
+          - Конспект: analog-circuit-design/lectures/l14/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l14/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l14/example.md
+          - Задачі: analog-circuit-design/lectures/l14/tasks.md
+          - Запитання: analog-circuit-design/lectures/l14/questions.md
+      - Лекція 15 (Випрямлячі, фільтри та стабілізатори живлення):
+          - Конспект: analog-circuit-design/lectures/l15/index.md
+          - Шпаргалка: analog-circuit-design/lectures/l15/cheat-sheet.md
+          - Приклад: analog-circuit-design/lectures/l15/example.md
+          - Задачі: analog-circuit-design/lectures/l15/tasks.md
+          - Запитання: analog-circuit-design/lectures/l15/questions.md
       - Лабораторні та практичні роботи:
-          - Командна робота 1 (Підсилювачі на BJT):
-              - Звіт з лабораторної роботи: analog-circuit-design/laboratoryWorks/team_work1/index.md
-              - Питання та відповіді (Q&A): analog-circuit-design/laboratoryWorks/team_work1/questions.md
-          - Практичне завдання 1 (Схема зміщення BJT): analog-circuit-design/laboratoryWorks/self_work1/index.md
+          - Вимірювання і звіти: analog-circuit-design/laboratoryWorks/index.md
+          - ЛР 2. Зворотний зв’язок у підсилювачах: analog-circuit-design/laboratoryWorks/work2/index.md
+          - ЛР 3. Операційні ланки нульового порядку: analog-circuit-design/laboratoryWorks/work3/index.md
+          - ЛР 4. Активні RC-фільтри: analog-circuit-design/laboratoryWorks/work4/index.md
   - Проектний менеджмент в ІТ (Project Management):
       - Лекція 1 (Основи, Стандарти, Життєві Цикли):
           - Конспект лекції: project-managment/l1/index.md
